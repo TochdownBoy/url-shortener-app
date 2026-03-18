@@ -3,10 +3,10 @@ import urlControllers from "../controllers/urlControllers.js";
 
 const router = new Router();
 
-router.post('/url', urlControllers.makeShorter);
-router.post('/url/:id', urlControllers.retrieveUrl);
-router.put('/url/:id', urlControllers.updateUrl);
-router.delete('/url/:id', urlControllers.deleteUrl);
-router.get('/url/:id/stats', urlControllers.getStats);
+router.post('/shorten', urlControllers.makeShorter);
+router.get('/shorten/:shortCode', urlControllers.retrieveUrl);
+router.put('/shorten/:shortCode', urlControllers.updateUrl);
+router.delete('/shorten/:shortCode', urlControllers.deleteUrl);
+router.get('/shorten/:shortCode/stats', urlControllers.getStats);
 
 export default router;
